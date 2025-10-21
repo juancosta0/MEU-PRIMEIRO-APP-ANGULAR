@@ -7,5 +7,12 @@ import { Component } from '@angular/core';
   styleUrl: './home.component.css'
 })
 export class HomeComponent {
-
+  meuBoleano = false;
+  atualizaBoleano() {
+    if (this.meuBoleano) {
+      this.meuBoleano = false;
+    } else {
+      this.meuBoleano = true;
+    }
+  }
 }
